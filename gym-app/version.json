@@ -1,0 +1,7 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkBase64Url": "https://raw.githubusercontent.com/azem3600-cloud/msar-social/main/gym-app/app.apk.b64",
+  "sha256": "5d05dc0ccd888855572e7d51103cd53b05df7086d1b86b0351dc3ddb72836cba",
+  "notes": "تحديث تلقائي من داخل التطبيق: فحص عند الفتح، تنزيل وتثبيت دون حذف بياناتك."
+}
