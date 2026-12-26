@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "2.0",
+  "versionCode": 4,
+  "versionName": "2.1",
   "apkBase64Url": "https://raw.githubusercontent.com/azem3600-cloud/msar-social/main/gym-app/app.apk.b64",
-  "sha256": "a32880886ec5f89dcde5df7946aa865225e0fe60fcee89b4ee2d5abdc3c3876c",
-  "notes": "منصة لياقة شخصية: لوحة وجدول أسبوعي ومكتبة 46 تمرينًا بالصور وBoditrax ومدرب ذكي وصور تقدم وعربي/إنجليزي، دون حذف بياناتك."
+  "sha256": "a18423edeaa6589560a319b5633b8e3f2f0ff9784936142ca2560e16c8b55d8b",
+  "notes": "إصلاح تناسق الشاشات على هونر وكل الأجهزة + بطاقة شاشة رئيسية واختصارات وتنبيهات راحة ومظهر فاتح/حسب النظام، دون حذف بياناتك."
 }
