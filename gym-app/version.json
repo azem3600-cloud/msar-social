@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "2.1",
+  "versionCode": 5,
+  "versionName": "2.2",
   "apkBase64Url": "https://raw.githubusercontent.com/azem3600-cloud/msar-social/main/gym-app/app.apk.b64",
-  "sha256": "a18423edeaa6589560a319b5633b8e3f2f0ff9784936142ca2560e16c8b55d8b",
-  "notes": "إصلاح تناسق الشاشات على هونر وكل الأجهزة + بطاقة شاشة رئيسية واختصارات وتنبيهات راحة ومظهر فاتح/حسب النظام، دون حذف بياناتك."
+  "sha256": "e68942ee385172eab732f6739bb189f3e7214c878b6f8f289db9e6fbf959e2bb",
+  "notes": "بطاقة شاشة رئيسية جديدة تملأ مساحتها بإحصائيات وزر بدء، أيقونات سفلية مرسومة متناسقة، وقسم سوار/ساعة ذكية جاهز عبر Health Connect متى ما صار عندك جهاز، دون حذف بياناتك."
 }
